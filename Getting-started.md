@@ -29,7 +29,7 @@ If you installed _Sova_ transpiler globally just run the script like this:
 ```
 sova index.sv
 ```
-But if you installed it locally into your npm project you need to add start script to your `package.json`
+But if you installed it locally into your npm project you need to add a start script to your `package.json`
 ```json
 {
  "scripts":{
@@ -40,10 +40,10 @@ But if you installed it locally into your npm project you need to add start scri
  }
 }
 ```
-and then just run
+and then you can just run
 ```
 npm start
 ```
-
-In both cases you will see `Hello World!` in your console </br>
-But if you have some troubles try to look at example
+### Result
+In both cases you will see `Hello World!` in your console <br/>
+But if you have some troubles try to look at [the example]()
