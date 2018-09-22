@@ -1,13 +1,10 @@
-## Installation
+# Getting started
 
-#### Globally
+## TLDR
 ```
 npm install -g sova
+echo console.log \'Hello World\!\' >> index.sv
+sova index.sv
 ```
 
-#### As local dependency 
-```
-npm install --save-dev sova
-```
-
-## Hello World
+## Expanded explanation
