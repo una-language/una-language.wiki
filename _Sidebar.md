@@ -8,3 +8,4 @@
 - #### Async functions and async evaluations
 - #### Arrays
 - #### Objects 
+- #### Strings
