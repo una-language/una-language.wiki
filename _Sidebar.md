@@ -1,4 +1,4 @@
-## Getting started
+## [Getting started](https://github.com/sergeyshpadyrev/sova/wiki/Getting-started)
 ## Syntax
 - #### Application order
 - #### Constant declaration
