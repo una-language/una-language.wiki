@@ -1,5 +1,5 @@
-# Getting started
-# Language
-## Syntax
-## Operators
-### Constants
+## Getting started
+## Language
+### Syntax
+#### Operators
+#### Constants
