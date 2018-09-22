@@ -5,6 +5,6 @@
 - #### Basis operations
 - #### Conditions and comparisons
 - #### Functions and evaluations
-- #### Async functions and evaluations
+- #### Async functions and async evaluations
 - #### Arrays
 - #### Objects 
