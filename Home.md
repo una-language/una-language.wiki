@@ -2,5 +2,9 @@
 ## Data structures
 ### List
 ### Map
+## Conditions and comparisons
 ## Functions
-## Anync functions
+### Simple
+### Async
+## Modules
+## Javascript Hacks
